@@ -95,8 +95,8 @@
 #### General
 
 * [toolz](https://github.com/pytoolz/toolz) ⭐ 5,161 | 🐛 159 | 🌐 Python | 📅 2026-10-07 ★5157 - "A functional standard library for Python".
-* [more-itertools](https://github.com/erikrose/more-itertools) ⭐ 4,110 | 🐛 31 | 🌐 Python | 📅 2026-11-23 ★4097 - "More routines for operating on iterables, beyond itertools".
-* [funcy](https://github.com/suor/funcy) ⭐ 3,508 | 🐛 31 | 🌐 Python | 📅 2026-10-26 ★3510 - "A fancy and practical functional tools".
+* [more-itertools](https://github.com/erikrose/more-itertools) ⭐ 4,110 | 🐛 33 | 🌐 Python | 📅 2026-11-23 ★4097 - "More routines for operating on iterables, beyond itertools".
+* [funcy](https://github.com/suor/funcy) ⭐ 3,507 | 🐛 31 | 🌐 Python | 📅 2026-10-26 ★3510 - "A fancy and practical functional tools".
 * [fn.py](https://github.com/kachayev/fn.py) ⭐ 3,364 | 🐛 33 | 🌐 Python | 📅 2022-08-30 ★3368 - "Functional programming in Python: implementation of missing features to enjoy FP" (unmaintained since 2014). [Unmaintained fork](https://github.com/fnpy/fn.py) ⭐ 155 | 🐛 6 | 🌐 Python | 📅 2023-06-14.
 * [PyFunctional](https://github.com/EntilZha/PyFunctional) ⭐ 2,482 | 🐛 12 | 🌐 Python | 📅 2025-03-13 ★2486 - "Python library for functional programming with collections in a data pipeline style".
 * [Pipe](https://github.com/JulienPalard/Pipe) ⭐ 2,111 | 🐛 17 | 🌐 Python | 📅 2025-03-23 ★2112 - "A Python library to use infix notation in Python".
@@ -104,7 +104,7 @@
 * [hask](https://github.com/billpmurphy/hask) ⭐ 876 | 🐛 13 | 🌐 Python | 📅 2018-08-08 ★876 - "Haskell language features and standard libraries in pure Python".
 * [Expression](https://github.com/cognitedata/Expression) ⭐ 790 | 🐛 5 | 🌐 Python | 📅 2026-11-21 ★777 - "Pragmatic functional programming for Python inspired by F#". Successor of OSlash.
 * [OSlash](https://github.com/dbrattli/oslash) ⭐ 756 | 🐛 2 | 🌐 Python | 📅 2026-11-25 ★757 - "Functors, Applicatives, And Monads in Python".
-* [Effect](https://github.com/python-effect/effect) ⭐ 388 | 🐛 11 | 🌐 Python | 📅 2022-06-26 ★386 - "Effect isolation in Python, to facilitate more purely functional code".
+* [Effect](https://github.com/python-effect/effect) ⭐ 389 | 🐛 11 | 🌐 Python | 📅 2022-06-26 ★386 - "Effect isolation in Python, to facilitate more purely functional code".
 * [Underscore.py](https://github.com/serkanyersen/underscore.py) ⭐ 290 | 🐛 13 | 🌐 Python | 📅 2023-01-02 ★291 - "A Python port of excellent javascript library underscore.js".
 * [fnc](https://github.com/dgilland/fnc) ⭐ 279 | 🐛 0 | 🌐 Python | 📅 2026-11-22 ★278 - "Functional programming in Python with generators and other utilities".
 * [PyMonad](https://github.com/jasondelaat/pymonad) ⭐ 210 | 🐛 14 | 🌐 Python | 📅 2024-05-04 ★211 - "a small library implementing monads and related data abstractions -- functors, applicative functors, and monoids -- for use in implementing functional style programs".
@@ -114,7 +114,7 @@
 * [Phi](https://github.com/cgarciae/phi) ⭐ 137 | 🐛 1 | 🌐 Python | 📅 2018-08-13 ★136 - "A library that intends to remove as much of the pain as possible from your functional programming experience in Python."
 * [unpythonic](https://github.com/Technologicat/unpythonic) ⭐ 107 | 🐛 17 | 🌐 Python | 📅 2026-11-27 ★105 - "Supercharge your Python with parts of Lisp and Haskell."
 * [ziopy](https://github.com/miiohio/ziopy) ⭐ 87 | 🐛 2 | 🌐 Python | 📅 2023-11-15 ★86 - "ZIO for Python (with ZIO = A type-safe, composable library for async and concurrent programming in Scala)"
-* [pyochain](https://github.com/OutSquareCapital/pyochain) ⭐ 79 | 🐛 22 | 🌐 Python | 📅 2026-11-28 ★76 - "Iterator, Result and Option written in Rust, for Python"
+* [pyochain](https://github.com/OutSquareCapital/pyochain) ⭐ 79 | 🐛 22 | 🌐 Python | 📅 2026-11-29 ★76 - "Iterator, Result and Option written in Rust, for Python"
 * [pyMonet](https://github.com/przemyslawjanpietrzak/pyMonet) ⭐ 36 | 🐛 4 | 🌐 Python | 📅 2026-04-13 ★36 - "High abstract python library for functional programming. Contains algebraic data structures known from Haskell or Scala".
 * [pyeffects](https://github.com/vickumar1981/pyeffects) ⭐ 34 | 🐛 13 | 🌐 Python | 📅 2024-07-15 ★34 - "Handle side-effects in Python like a boss. Implements functional types for Either, Option, Try, and Future."
 * [Compose](https://github.com/mentalisttraceur/python-compose) ⭐ 34 | 🐛 1 | 🌐 Python | 📅 2024-09-27 ★34 - The classic compose, with all the Pythonic features.
@@ -167,7 +167,7 @@ Note: Pattern matching is now a standard feature in [Python 3.10](https://www.py
 
 #### Lenses and declarative data manipulations
 
-* [Glom](https://github.com/mahmoud/glom) ⭐ 2,168 | 🐛 152 | 🌐 Python | 📅 2026-09-08 ★2167 - "Python's nested data operator (and CLI), for all your declarative restructuring needs.".
+* [Glom](https://github.com/mahmoud/glom) ⭐ 2,169 | 🐛 154 | 🌐 Python | 📅 2026-09-08 ★2167 - "Python's nested data operator (and CLI), for all your declarative restructuring needs.".
 * [python-lenses](https://github.com/ingolemo/python-lenses) ⭐ 337 | 🐛 4 | 🌐 Python | 📅 2026-11-09 ★337 - "A python lens library for manipulating deeply nested immutable structures".
 
 #### Other / specialized
@@ -189,7 +189,7 @@ Functional programming languages that are not Python but are related to the Pyth
 #### Active languages
 
 * [Hy](https://github.com/hylang/hy) ⭐ 5,448 | 🐛 10 | 🌐 Python | 📅 2026-11-27 ★5437 - "A dialect of Lisp that's embedded in Python".
-* [Coconut](https://github.com/evhub/coconut) ⭐ 4,356 | 🐛 53 | 🌐 Python | 📅 2026-11-28 ★4356 - "Simple, elegant, Pythonic functional programming".
+* [Coconut](https://github.com/evhub/coconut) ⭐ 4,356 | 🐛 53 | 🌐 Python | 📅 2026-11-29 ★4356 - "Simple, elegant, Pythonic functional programming".
 * [Basilisp](https://github.com/basilisp-lang/basilisp) ⭐ 485 | 🐛 48 | 🌐 Python | 📅 2026-11-24 ★480 - "A Clojure-compatible(-ish) Lisp dialect targeting Python 3.8+".
 
 #### Dead languages
@@ -206,4 +206,4 @@ Functional programming languages that are not Python but are related to the Pyth
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
