@@ -23,7 +23,7 @@
                     "open_issues": 159,
                     "owner": "pytoolz",
                     "repo": "toolz",
-                    "stars": 5161,
+                    "stars": 5162,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:32:49.282Z"
@@ -40,11 +40,11 @@
                     "id": 4144530,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T22:48:18Z",
-                    "open_issues": 33,
+                    "last_commit": "2026-11-30T20:36:26Z",
+                    "open_issues": 28,
                     "owner": "more-itertools",
                     "repo": "more-itertools",
-                    "stars": 4110,
+                    "stars": 4111,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:32:49.282Z"
@@ -65,7 +65,7 @@
                     "open_issues": 31,
                     "owner": "Suor",
                     "repo": "funcy",
-                    "stars": 3507,
+                    "stars": 3508,
                     "topics": [
                       "functional-programming",
                       "python",
@@ -156,7 +156,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-28T18:05:22Z",
-                    "open_issues": 1,
+                    "open_issues": 2,
                     "owner": "dgilland",
                     "repo": "pydash",
                     "stars": 1449,
@@ -203,11 +203,11 @@
                     "id": 298085065,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-21T08:44:12Z",
-                    "open_issues": 5,
+                    "last_commit": "2026-11-30T04:13:20Z",
+                    "open_issues": 7,
                     "owner": "dbrattli",
                     "repo": "Expression",
-                    "stars": 790,
+                    "stars": 791,
                     "topics": [
                       "fsharp",
                       "functional-programming",
@@ -261,7 +261,7 @@
                     "open_issues": 11,
                     "owner": "python-effect",
                     "repo": "effect",
-                    "stars": 389,
+                    "stars": 390,
                     "topics": [
                       "effects",
                       "free-monad",
@@ -541,7 +541,7 @@
                     "id": 1012160857,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T15:40:37Z",
+                    "last_commit": "2026-11-30T19:51:10Z",
                     "open_issues": 22,
                     "owner": "OutSquareCapital",
                     "repo": "pyochain",
@@ -698,6 +698,35 @@
                     ]
                   },
                   "first_seen": "2026-08-28T23:32:49.282Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "pyrio",
+                  "description": "*2 - Functional-style Streams library for processing collections and files using fluent API's.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Functional-style Streams API",
+                    "homepage": "https://pypi.org/project/pyrio/",
+                    "id": 848949572,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-29T09:30:01Z",
+                    "open_issues": 0,
+                    "owner": "kaliv0",
+                    "repo": "pyrio",
+                    "stars": 2,
+                    "topics": [
+                      "dragons",
+                      "file-processing",
+                      "fluent-api",
+                      "functional-programming",
+                      "leetcode",
+                      "python-functional",
+                      "streams-api"
+                    ]
+                  },
+                  "first_seen": "2026-12-01T04:40:26.531Z"
                 }
               ],
               "description": null,
@@ -718,8 +747,8 @@
                     "id": 167689891,
                     "language": "Python",
                     "license": "BSD-2-Clause",
-                    "last_commit": "2026-11-27T18:26:00Z",
-                    "open_issues": 78,
+                    "last_commit": "2026-11-30T21:18:12Z",
+                    "open_issues": 79,
                     "owner": "dry-python",
                     "repo": "returns",
                     "stars": 4392,
@@ -928,7 +957,7 @@
                     "open_issues": 13,
                     "owner": "MagicStack",
                     "repo": "immutables",
-                    "stars": 1203,
+                    "stars": 1202,
                     "topics": [
                       "frozen",
                       "hamt",
@@ -1372,7 +1401,7 @@
                     "open_issues": 9,
                     "owner": "life4",
                     "repo": "deal",
-                    "stars": 926,
+                    "stars": 927,
                     "topics": [
                       "contracts",
                       "contracts-programming",
@@ -1643,7 +1672,7 @@
                     "open_issues": 10,
                     "owner": "hylang",
                     "repo": "hy",
-                    "stars": 5448,
+                    "stars": 5449,
                     "topics": [
                       "compiler",
                       "hy",
@@ -1667,11 +1696,11 @@
                     "id": 24804430,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T11:43:13Z",
-                    "open_issues": 53,
+                    "last_commit": "2026-12-01T03:58:15Z",
+                    "open_issues": 31,
                     "owner": "evhub",
                     "repo": "coconut",
-                    "stars": 4356,
+                    "stars": 4355,
                     "topics": [
                       "coconut",
                       "compiler",
@@ -1904,7 +1933,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:44:17.785Z",
+    "last_updated": "2026-12-01T04:40:26.531Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to functional programming in Python.",
@@ -1912,7 +1941,7 @@
       "id": 76450431,
       "language": null,
       "license": null,
-      "last_commit": "2026-10-02T17:24:22Z",
+      "last_commit": "2026-11-30T18:00:02Z",
       "open_issues": 8,
       "owner": "sfermigier",
       "repo": "awesome-functional-python",
@@ -1923,7 +1952,7 @@
         "python"
       ]
     },
-    "original_repository_sha": "ccbb36b900e86315d189890beea9cc6bcaf8c4a7",
+    "original_repository_sha": "063630a329e2b41290ef0ef98e2b127b9234af3e",
     "enhanced_repository": "enhansome/enhansome-functional-python",
     "enhanced_repository_description": null,
     "title": "Awesome functional python with stars"
